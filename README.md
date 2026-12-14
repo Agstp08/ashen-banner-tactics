@@ -34,9 +34,9 @@ That copies `game/` and `screenshots/` into `out/` and writes `out/dossier.json`
 - `game/src/config.js` — classes, terrain and the three maps.
 - `game/src/world.js` — rules: Dijkstra movement, combat maths, abilities, enemy AI.
 - `game/src/render.js` — canvas drawing: board, units, turn order, unit card, forecast, log.
-- `game/src/main.js` — input, turn flow, enemy phase, staged screenshot states (`?shot=start|select|battle|victory`).
+- `game/src/main.js` — input, turn flow, enemy phase, staged screenshot states (`?shot=board|select|battle|victory`).
 - `game/src/audio.js` — synthesized sound effects.
-- `screenshots/` — four real renders of the game (title, move, battle, victory).
+- `screenshots/` — four real renders of the game (opening board, move highlight, mid-battle forecast, victory).
 - `main.ts` / `serve.ts` — dossier entrypoint and local static server (Node 22).
 
 MIT licensed; see `LICENSE`.
